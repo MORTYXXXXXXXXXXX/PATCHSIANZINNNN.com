@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Canal de Mods - Patchsianzin</title>
+  <link rel="stylesheet" href="ian.css">
+</head>
+<body>
+
+  <header>
+    <h1>
+      <img src="https://i.ibb.co/Gv2t0fX4/patchsianzin.png" 
+           alt="Logo Patchsianzin" width="400">
+    </h1>
+
+    <div id="pesquisa-mods">
+      <input type="text" id="barraPesquisa" 
+             placeholder="Pesquisar mods..." 
+             onkeyup="filtrarMods()">
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="#sobre">SOBRE</a></li>
+        <li><a href="#cortes">CORTES</a></li>
+        <li><a href="#mods recentes">MODS RECENTES</a></li>
+        <li><a href="#contato">CONTATO</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="sobre">
+      <h2>SOBRE O SITE</h2>
+      <p>ESTE SITE COMPARTILHA OS MELHORES MODS DA COMUNIDADE DE PES PARA PPSSPP!!!</p>
+      <img src="https://i.ibb.co/xKcNhSQ4/1757468696781.png" 
+           alt="Banner representativo do canal Patchsianzin" width="1000">
+    </section>
+
+    <section id="mods recentes">
+  <h2>MODS RECENTES</h2>
+
+  <div class="download-grid">
+    <div class="download-item">
+      <a href="https://4br.me/im0oX" download>
+        <img src="https://i.ibb.co/KzSfvWvq/1758401977658.png" alt="EA Sports FC 26 x Nike Phantom 6 Low Elite">
+      </a>
+      <p>EA Sports FC 26 x Nike Phantom 6 Low Elite</p>
+    </div>
+
+    <div class="download-item">
+      <a href="https://4br.me/zaMITgp7N" download>
+        <img src="https://i.ibb.co/zkwZvz0/1758409861099.png" alt="Nike Phantom 6 High Elite 'EA SPORTS FC">
+      </a>
+      <p>Nike Phantom 6 High Elite 'EA SPORTS FC'</p>
+    </div>
+  </div>
+
+  <div class="download-grid">
+    <div class="download-item">
+      <a href="https://4br.me/mfpA4jX" download>
+        <img src="https://i.ibb.co/MLctFGd/1758410185577.png" alt="CHUTEIRA BAPE X ADIDAS F50 ELITE DE CAMPO">
+      </a>
+      <p>CHUTEIRA BAPE X ADIDAS F50 ELITE DE CAMPO</p>
+    </div>
+
+    <div class="download-item">
+      <a href="https://4br.me/lS7C" download>
+        <img src="https://i.ibb.co/V00sdPPC/1758410907994.png" alt="CHUTEIRA ADIDAS PREDATOR ELITE FT FG BAPE">
+      </a>
+      <p>CHUTEIRA ADIDAS PREDATOR ELITE FT FG BAPE</p>
+    </div>
+  </div>
+</section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <p>Entre em contato pelo e-mail: 
+        <a href="mailto:Patchsianzin@gmail.com">Patchsianzin@gmail.com</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Patchsianzin. Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    function filtrarMods() {
+      let input = document.getElementById("barraPesquisa").value.toLowerCase();
+      let items = document.getElementsByClassName("download-item");
+
+      for (let i = 0; i < items.length; i++) {
+        let texto = items[i].innerText.toLowerCase();
+        items[i].style.display = texto.includes(input) ? "" : "none";
+      }
+    }
+  </script>
+
+</body>
+</html>
